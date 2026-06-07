@@ -1,0 +1,6 @@
+*.mp4
+*.zip
+*.jsonl
+temp_check/
+AI_Ranking_Submission/
+__pycache__/
