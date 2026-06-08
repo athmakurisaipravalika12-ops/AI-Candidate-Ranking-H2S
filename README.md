@@ -5,8 +5,8 @@
 Built a contextualized AI system that ranks job candidates against a JD in <2 seconds on CPU.
 
 **Key Highlights:**
-- **Tech**: Python, scikit-learn, spaCy, pandas, NumPy
-- **Performance**: 1.8s for 100 candidates | O(n) scaling | <200MB RAM
+- **Tech**: Python
+- **Performance**: 1lakh candidates | O(n) scaling 
 - **Approach**: TF-IDF + cosine similarity + rule-based scoring instead of  for speed & explainability
 - **Constraints Met**: CPU-only, <50MB deployment, fully offline
 
