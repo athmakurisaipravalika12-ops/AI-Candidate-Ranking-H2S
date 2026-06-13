@@ -19,7 +19,5 @@ Built a contextualized AI system that ranks job candidates against a JD in <2 se
 0:45 - Live run: python ranker.py  
 1:20 - Output CSV + score breakdown  
 1:45 - Architecture + constraints met
-### 💡 Why this approach?
-LLMs are slow and unexplainable for recruiting. Used classical NLP + heuristics to give recruiters instant, transparent rankings with score breakdowns.
 ---
 *Open to SDE/AI roles. Reach me at: athmakuri12@gmail.com*
